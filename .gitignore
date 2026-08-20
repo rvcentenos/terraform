@@ -1,0 +1,22 @@
+# Archivos de estado local (¡Contienen datos sensibles!)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Archivos de variables con credenciales/secretos
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Directorio de trabajo local de Terraform
+.terraform/
+.terraform.lock.hcl # (Opcional: puedes versionarlo si quieres congelar proveedores, pero usualmente se ignora en proyectos personales)
+
+# Logs de fallos
+crash.log
+crash.*.log
+
+# Archivos de entorno
+.env
